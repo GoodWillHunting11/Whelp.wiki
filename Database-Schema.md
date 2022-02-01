@@ -55,7 +55,6 @@
 | id            | integer       | not null, primary key  | 
 | name         | string(50)       | not null, unique | 
 
-#### A category has many businesses.
 
 # Catjoins
 | Column Name   | Data Type     | Details |
