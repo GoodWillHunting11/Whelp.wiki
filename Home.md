@@ -5,7 +5,7 @@ Whelp is a clone of Yelp for all things dog related.
 ## [Feature List](https://github.com/GoodWillHunting11/Whelp/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product
 
-## [Layout](https://github.com/scorbz9/Jolly-Jingles/wiki/Layout)
+## [Layout](https://github.com/GoodWillHunting11/Whelp/wiki/Layout)
 
 ## [Database Schema](https://github.com/GoodWillHunting11/Whelp/wiki/Database-Schema)
 Schema of the PostgreSQL database
