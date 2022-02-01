@@ -14,8 +14,8 @@
 * Admin users can delete a business listing
 
 ## 3. Create Reviews and Ratings
-* Logged in users can view, write, edit, or delete reviews from the business listing page
-* Logged out users can access reviews left by other users in the reviews section of a particular business listing page
+* Logged in users can view, write, edit, or delete reviews/ratings from the business listing page
+* Logged out users can access reviews/ratings left by other users in the reviews/ratings section of a particular business listing page
 
 ## 4. Search for businesses 
 
