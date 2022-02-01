@@ -9,7 +9,6 @@
 | created_at	| datetime	| not null  |
 | updated_at	| datetime	| not null  |
 
-#### A User has many reviews.
 
 # Businesses
 | Column Name   | Data Type     | Details |
@@ -25,9 +24,6 @@
 | created_at	| datetime	| not null  |
 | updated_at	| datetime	| not null  |
 
-#### A business has many reviews.
-#### A business has a map.
-#### A business has many categories.
 
 # Reviews
 | Column Name   | Data Type     | Details |
@@ -40,7 +36,8 @@
 | created_at	| datetime	| not null  |
 | updated_at	| datetime	| not null  |
 
-#### A review belongs to a business.
+* `userId` references `users` table
+* `businessId` references `businessess` table
 
 # Maps
 | Column Name   | Data Type     | Details |
@@ -50,7 +47,7 @@
 | lat      | float    | not null  |
 | businessId | integer       | not null, foreign key  |
 
-#### A map belongs to a business.
+* `businessId` references `businessess` table
 
 # Categories
 | Column Name   | Data Type     | Details |
@@ -66,3 +63,6 @@
 | id            | integer       | not null, primary key  | 
 | businessId            | integer       | not null, foreign key  | 
 | categoryId            | integer       | not null, foreign key  | 
+
+* `businessId` references `businessess` table
+* `categoryId` references `categories` table
