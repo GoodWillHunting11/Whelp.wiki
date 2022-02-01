@@ -1,0 +1,20 @@
+# MVP List
+
+## 1. New Account creation, log in, log out
+* Users can create an account
+* Users can log in and log out
+* Make certain features only usable to logged in users
+* Logged in users are redirected to their tasks/lists or profile page*
+* Logged out users are redirected to home page
+
+## 2. Create Business Listing
+* Logged in user can create business listings to review if the business listings do not exist
+* Admin users can edit business listings
+* Business listings display business information, ratings, reviews, and business images
+* Admin users can delete a business listing
+
+## 3. Create Reviews and Ratings
+
+## 4. Search for businesses 
+
+## 5. Maps
