@@ -60,17 +60,17 @@
 
 ### Ratings and Reviews (CRUD)
 
-- As a logged out user, I want to be able to access a list of reviews on a business listing page.
+- As a logged out user, I want to be able to access a list of reviews/ratings on a business listing page.
     * So that I can see what other people think about a given business.
 
-- As a logged in user, I would like be able to leave my own reviews for a particular business listing
+- As a logged in user, I would like be able to leave my own reviews/ratings for a particular business listing
     * So that I can share my thoughts about a particular business with other users
 
-- As a logged in user, I would like be able to edit the reviews I've left
-    * So I can fix typos I may have accidentally left in a review
-    * And so that I can alter a review in the event that my thoughts toward a business change
+- As a logged in user, I would like be able to edit the reviews/ratings I've left
+    * So I can fix typos I may have accidentally left in a review/rating
+    * And so that I can alter a review/rating in the event that my thoughts toward a business change
 
-- As a logged in user, I would like be able to delete the reviews I've left
+- As a logged in user, I would like be able to delete the reviews/ratings I've left
     * So that I can remove my thoughts on a particular business from public view
 
 ### Maps (Partial CRUD)
