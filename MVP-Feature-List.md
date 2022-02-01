@@ -18,3 +18,6 @@
 ## 4. Search for businesses 
 
 ## 5. Maps
+* Maps display the location of a specific business listing
+* Maps display the location of several business listings when searching for business listings
+* Admin users can edit business listing locations
