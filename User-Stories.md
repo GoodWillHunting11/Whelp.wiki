@@ -46,7 +46,7 @@
 
 ### Business Listing (CRUD)
 
- - As a logged in user, I would like to be able to create a new business listing if it does not exist 
+- As a logged in user, I would like to be able to create a new business listing if it does not exist 
      * So that I can add my rating and review to that business
      * And enable others to do the same
 
@@ -60,4 +60,10 @@
 
 ### Ratings and Reviews (CRUD)
 ### Maps (Partial CRUD)
+- As a logged in user, I would like a map to display the location of a business listing
+    * So that I can see if that is somewhere I'm willing to travel if I'm in need of their services
+
+- As a logged in "admin" user, I want to be able to edit the location of a specific business listing
+    * So that the location remains accurate in the event that the business listing moves locations or a user enters inaccurate information
+
 ### Search and Filters (Partial CRUD)
