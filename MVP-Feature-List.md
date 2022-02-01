@@ -15,7 +15,7 @@
 
 ## 3. Create Reviews and Ratings
 * Logged in users can view, write, edit, or delete reviews from the business listing page
-* Logged out users can view reviews left by other users in the reviews section of a particular business listing page
+* Logged out users can access reviews left by other users in the reviews section of a particular business listing page
 
 ## 4. Search for businesses 
 
