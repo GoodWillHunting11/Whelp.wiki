@@ -18,23 +18,23 @@
     * I would like the website to inform me of the validations I failed to pass and repopulate the form with valid entries except my password
 
 ### Demo User
- * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-    * When I'm on either the /signup or /login pages:
-        - I can click on a Demo User button to log me in and allow me access as an admin user to give me access to all CRUD functions.
-           * So that I can test the site's features and functionality without needing to stop and enter credentials.
+ * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in
+    * When I'm on either the /signup or /login pages
+        - I can click on a Demo User button to log me in and allow me access as an admin user to give me access to all CRUD functions
+           * So that I can test the site's features and functionality without needing to stop and enter credentials
 
 ### Log Out
      
- * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-	 * While on any page of the site:
-		 * I can log out of my account and be redirected to the splash page for unautehtnicated users.
-			 * So that I can easily log out to keep my information secure.
+ * As a logged in user, I want to log out via an easy to find log out button on the navigation bar
+	 * While on any page of the site
+		 * I can log out of my account and be redirected to the splash page for unautehtnicated users
+			 * So that I can easily log out to keep my information secure
 
 # whelp!
 
 ### User Home Page
 
- - As a logged in user, I would like to have a navigation bar. 
+ - As a logged in user, I would like to have a navigation bar
      * So that I can navigate to a page to write a review for a new business listing or
      * Write a review for an existing business listing found either through the search bar or by using categorical filters
 
@@ -60,8 +60,8 @@
 
 ### Ratings and Reviews (CRUD)
 
-- As a logged out user, I want to be able to access a list of reviews/ratings on a business listing page.
-    * So that I can see what other people think about a given business.
+- As a logged out user, I want to be able to access a list of reviews/ratings on a business listing page
+    * So that I can see what other people think about a given business
 
 - As a logged in user, I would like be able to leave my own reviews/ratings for a particular business listing
     * So that I can share my thoughts about a particular business with other users
