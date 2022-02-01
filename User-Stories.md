@@ -81,3 +81,8 @@
     * So that the location remains accurate in the event that the business listing moves locations or a user enters inaccurate information
 
 ### Search and Filters (Partial CRUD)
+- As a logged in user, I would like to search a business listing by name via the search bar.
+    * So that I can find a business that provides the services that i need.
+
+- As a logged in user, I would like to filter the business listings by category.
+    * So that I can see a list of business that match the type of service that i need.
