@@ -71,7 +71,7 @@
     * And so that I can alter a review in the event that my thoughts toward a business change
 
 - As a logged in user, I would like be able to delete the reviews I've left
-    * So that I can remove my thoughts from public view
+    * So that I can remove my thoughts on a particular business from public view
 
 ### Maps (Partial CRUD)
 - As a logged in user, I would like a map to display the location of a business listing
