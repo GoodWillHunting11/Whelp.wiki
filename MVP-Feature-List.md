@@ -18,6 +18,8 @@
 * Logged out users can access reviews/ratings left by other users in the reviews/ratings section of a particular business listing page
 
 ## 4. Search for businesses 
+* Logged in users should be able to post a search.
+* Logged in users should be able to view businesses listings based on a category.
 
 ## 5. Maps
 * Maps display the location of a specific business listing
