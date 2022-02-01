@@ -1,6 +1,6 @@
 # MVP List
 
-## 1. New Account creation, log in, log out
+## 1. New Account Creation, Log In, Log Out
 * Users can create an account
 * Users can log in and log out
 * Make certain features only usable to logged in users
@@ -17,7 +17,7 @@
 * Logged in users can view, write, edit, or delete reviews/ratings from the business listing page
 * Logged out users can access reviews/ratings left by other users in the reviews/ratings section of a particular business listing page
 
-## 4. Search for businesses 
+## 4. Search for Businesses 
 * Logged in users should be able to post a search
 * Logged in users should be able to view businesses listings based on a category
 
