@@ -4,6 +4,7 @@
 | id            | integer       | not null, primary key  | 
 | email         | string       | not null, unique  | 
 | username      | string(50)    | not null, unique  |
+| zipcode       | integer       | not null | 
 | hashedPassword | string       | not null  |
 | role | string       | not null, default="member"  |
 | created_at	| datetime	| not null  |
