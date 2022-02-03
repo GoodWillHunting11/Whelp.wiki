@@ -57,7 +57,7 @@
 | name         | string(50)       | not null, unique | 
 
 
-# Catjoins
+# Businesses_Categories
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
