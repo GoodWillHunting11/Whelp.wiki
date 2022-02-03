@@ -15,13 +15,13 @@
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| name         | string        | not null | 
-| address      | string(50)    | not null |
-| city | string       | not null  |
-| state | string       | not null |
-| zip | string       | not null |
-| phone | string       | not null |
-| website | string       | not null |
+| name         | string(255)        | not null | 
+| address      | string(255)    | not null |
+| city | string(25)       | not null  |
+| state | string(2)       | not null |
+| zip | string(15)       | not null |
+| phone | string(15)       | not null |
+| website | string(255)       | not null |
 | created_at	| datetime	| not null  |
 | updated_at	| datetime	| not null  |
 
