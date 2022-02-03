@@ -32,7 +32,7 @@
 | id            | integer       | not null, primary key  | 
 | rating         | integer        | not null | 
 | review      | string    | not null |
-| userId | integer       | not null, foreign key  |
+| user_id | integer       | not null, foreign key  |
 | business_id | integer       | not null, foreign key |
 | created_at	| datetime	| not null  |
 | updated_at	| datetime	| not null  |
