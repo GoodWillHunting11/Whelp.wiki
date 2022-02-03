@@ -2,11 +2,16 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## Businesses
-* A logged in user may get, add, edit, and delete one of their own tasks without causing a refresh/redirect.
+* A logged in member user may get and add businesses.
   * `GET /api/businesses`
   * `GET /api/businesses/<int:id>`
   * `POST /api/businesses`
-  * `PUT /api/businesses/<int:id>`
+
+* A logged in admin user may get, add, edit, and delete businesses.
+  * `GET /api/businesses`
+  * `GET /api/businesses/<int:id>`
+  * `POST /api/businesses`
+  * `PATCH /api/businesses/<int:id>`
   * `DELETE /api/businesses/<int:id>`
 
 ## Reviews
