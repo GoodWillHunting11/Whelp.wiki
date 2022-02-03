@@ -33,12 +33,12 @@
 | rating         | integer        | not null | 
 | review      | string    | not null |
 | userId | integer       | not null, foreign key  |
-| businessId | integer       | not null, foreign key |
+| business_id | integer       | not null, foreign key |
 | created_at	| datetime	| not null  |
 | updated_at	| datetime	| not null  |
 
-* `userId` references `users` table
-* `businessId` references `businessess` table
+* `user_id` references `users` table
+* `business_id` references `businessess` table
 
 # Maps
 | Column Name   | Data Type     | Details |
@@ -46,9 +46,9 @@
 | id            | integer       | not null, primary key  | 
 | long         | float       | not null | 
 | lat      | float    | not null  |
-| businessId | integer       | not null, foreign key  |
+| business_id | integer       | not null, foreign key  |
 
-* `businessId` references `businessess` table
+* `business_id` references `businessess` table
 
 # Categories
 | Column Name   | Data Type     | Details |
@@ -61,8 +61,8 @@
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| businessId            | integer       | not null, foreign key  | 
-| categoryId            | integer       | not null, foreign key  | 
+| business_id            | integer       | not null, foreign key  | 
+| category_id            | integer       | not null, foreign key  | 
 
-* `businessId` references `businessess` table
-* `categoryId` references `categories` table
+* `business_id` references `businessess` table
+* `category_id` references `categories` table
