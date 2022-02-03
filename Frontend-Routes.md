@@ -23,6 +23,12 @@ If user is not logged in, the user login and sign up buttons will display on a s
 ## Logged In Views
 ### `/businesses`
 
-If user is not logged in, the user login and sign up buttons will display on a splash page. If the user IS logged in, they will be redirected to a "/" view exclusively for logged in users. The logged in "/" view will allow users to search for businesses and see suggested businesses.
+Allow users to view a list of businesses sorted alphabetically.
 
-  * `GET /`
+  * `GET /businessess`
+
+### `/businesses/<int:id>`
+
+Allow users to view a specific business' page that displays images, reviews, and other relevant business information
+
+  * `GET /businessess/<int:id>`
