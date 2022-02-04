@@ -40,6 +40,19 @@
 * `user_id` references `users` table
 * `business_id` references `businessess` table
 
+# Photos
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| url         | string        | not null | 
+| user_id | integer       | not null, foreign key  |
+| business_id | integer       | not null, foreign key |
+| created_at	| datetime	| not null  |
+| updated_at	| datetime	| not null  |
+
+* `user_id` references `users` table
+* `business_id` references `businessess` table
+
 # Maps
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
