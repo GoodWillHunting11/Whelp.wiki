@@ -16,13 +16,13 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Reviews
 * A logged out member user may get reviews.
-  * `GET /api/reviews`
+  * `GET /api/businesses/<int:id>/reviews`
 
 * A logged in member user may get, add, edit, and delete reviews.
-  * `GET /api/reviews`
-  * `POST /api/reviews`
-  * `PATCH /api/reviews/<int:id>`
-  * `DELETE /api/reviews/<int:id>`
+  * `GET /api/businesses/<int:id>/reviews`
+  * `POST /api/businesses/<int:id>/reviews`
+  * `PATCH /api/businesses/<int:id>/reviews/<int:id>`
+  * `DELETE /api/businesses/<int:id>/reviews/<int:id>`
 
 ## Maps
 ## Categories
