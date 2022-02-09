@@ -33,7 +33,6 @@ Allow users to view a list of businesses sorted alphabetically.
 
 Allow users to view a specific business' page that displays images, reviews, and other relevant business information
 
-  * `GET /businesses/<int:id>`
   * `GET /businesses/<int:id>/photos/upload`
   * `GET /businesses/<int:id>/photos`
   * `GET /businesses/<int:id>/reviews/new`
