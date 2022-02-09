@@ -34,6 +34,6 @@ Allow users to view a specific business' page that displays images, reviews, and
   * `GET /businessess/<int:id>`
   * `GET /businessess/<int:id>/photos/upload`
   * `GET /businessess/<int:id>/photos`
-  * `GET /businesses/edit/<int:id>`
   * `GET /businessess/<int:id>/reviews/new`
+  * `GET /businesses/edit/<int:id>`
   * `GET /businessess/<int:id>/reviews/<int:id>/edit`
