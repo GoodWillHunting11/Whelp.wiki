@@ -20,6 +20,8 @@ This page displays a signup form with username, email, and password
 If user is not logged in, the user login and sign up buttons will display on a splash page and the add a business/search/category buttons will redirect to the login form. If the user IS logged in, they will be redirected to a "/" view exclusively for logged in users. The logged in "/" view will allow users to search for businesses by search input or category and see suggested businesses.
 
   * `GET /`
+  * `GET /login`
+  * `GET /signup`
 
 ## Logged In Views
 ### `/`
