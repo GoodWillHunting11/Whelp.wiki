@@ -21,19 +21,21 @@ If user is not logged in, the user login and sign up buttons will display on a s
   * `GET /`
 
 ## Logged In Views
-### `/businesses`
+### `/`
 
 Allow users to view a list of businesses sorted alphabetically.
 
-  * `GET /businessess`
+  * `GET /businesses/<int:id>`
+  * (routes for search view goes here)
+  * (routes for category view goes here)
 
 ### `/businesses/<int:id>`
 
 Allow users to view a specific business' page that displays images, reviews, and other relevant business information
 
-  * `GET /businessess/<int:id>`
-  * `GET /businessess/<int:id>/photos/upload`
-  * `GET /businessess/<int:id>/photos`
-  * `GET /businessess/<int:id>/reviews/new`
+  * `GET /businesses/<int:id>`
+  * `GET /businesses/<int:id>/photos/upload`
+  * `GET /businesses/<int:id>/photos`
+  * `GET /businesses/<int:id>/reviews/new`
   * `GET /businesses/edit/<int:id>`
-  * `GET /businessess/<int:id>/reviews/<int:id>/edit`
+  * `GET /businesses/<int:id>/reviews/<int:id>/edit`
