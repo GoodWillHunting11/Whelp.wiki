@@ -11,8 +11,6 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/GoodWillHunting11/Whelp/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-## [Layout](https://github.com/GoodWillHunting11/Whelp/wiki/Layout)
-
 ## [Frontend Routes](https://github.com/GoodWillHunting11/Whelp/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
