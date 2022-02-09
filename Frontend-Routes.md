@@ -1,5 +1,6 @@
 # User-facing routes
 
+## Logged Out Views
 ### `/login`
 
 This page displays a login form with email and password
