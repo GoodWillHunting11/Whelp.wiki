@@ -26,8 +26,8 @@ If user is not logged in, the user login and sign up buttons will display on a s
 Allow users to view a list of businesses sorted alphabetically.
 
   * `GET /businesses/<int:id>`
-  * (routes for search view goes here)
-  * (routes for category view goes here)
+  * (route for search view goes here)
+  * (route for category view goes here)
 
 ### `/businesses/<int:id>`
 
