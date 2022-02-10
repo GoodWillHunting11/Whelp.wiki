@@ -4,8 +4,8 @@
 * Users can create an account
 * Users can log in and log out
 * Make certain features only usable to logged in users
-* Logged in users are redirected to their tasks/lists or profile page*
-* Logged out users are redirected to home page
+* Logged in users are redirected to the business roll page*
+* Logged out users are redirected to the splash page
 
 ## 2. Create Business Listing
 * Logged in user can create business listings to review if the business listings do not exist
@@ -18,10 +18,12 @@
 * Logged out users can access reviews/ratings left by other users in the reviews/ratings section of a particular business listing page
 
 ## 4. Search for Businesses 
-* Logged in users should be able to post a search
+* Logged in users should be able to search for businesses
 * Logged in users should be able to view businesses listings based on a category
 
 ## 5. Maps
 * Maps display the location of a specific business listing
-* Maps display the location of several business listings when searching for business listings
-* Admin users can edit business listing locations
+
+## 6. Photos
+* Logged in users can upload photos for individual businesses
+* Admin users can delete any photo
