@@ -31,3 +31,5 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/businesses/<int:id>/photos`
   * `POST /api/photos/new`
   * `DELETE /api/photos/delete/<int:id>`
+
+ 
