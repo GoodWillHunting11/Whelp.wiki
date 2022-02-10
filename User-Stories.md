@@ -17,8 +17,8 @@
 - As a registered user using invalid data
     * I would like the website to inform me of the validations I failed to pass and repopulate the form with valid entries except my password
 
-### Demo User
- * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in
+### Demo User (admin)
+ * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest awithout signing up or logging in
     * When I'm on either the /signup or /login pages
         - I can click on a Demo User button to log me in and allow me access as an admin user to give me access to all CRUD functions
            * So that I can test the site's features and functionality without needing to stop and enter credentials
@@ -47,7 +47,7 @@
 ### Business Listing (CRUD)
 
 - As a logged in user, I would like to be able to create a new business listing if it does not exist 
-     * So that I can add my rating and review to that business
+     * So that I can add my rating, review, and photos to that business
      * And enable others to do the same
 
 - As a logged in user, I would like be directed to the businesses that I have added
