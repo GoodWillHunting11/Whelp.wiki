@@ -22,5 +22,12 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PATCH /api/businesses/<int:id>/reviews/<int:id>`
   * `DELETE /api/businesses/<int:id>/reviews/<int:id>`
 
-## Maps
-## Categories
+## Photos
+* A logged in member user may get and add photos.
+  * `GET /api/businesses/<int:id>/photos`
+  * `POST /api/photos/new`
+
+* A logged in admin user may get, add, and delete photos.
+  * `GET /api/businesses/<int:id>/photos`
+  * `POST /api/photos/new`
+  * `DELETE /api/photos/delete/<int:id>`
