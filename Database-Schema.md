@@ -53,15 +53,6 @@
 * `user_id` references `users` table
 * `business_id` references `businessess` table
 
-# Maps
-| Column Name   | Data Type     | Details |
-| ------------- | ------------- | ------------- |
-| id            | integer       | not null, primary key  | 
-| long         | float       | not null | 
-| lat      | float    | not null  |
-| business_id | integer       | not null, foreign key  |
-
-* `business_id` references `businessess` table
 
 # Categories
 | Column Name   | Data Type     | Details |
