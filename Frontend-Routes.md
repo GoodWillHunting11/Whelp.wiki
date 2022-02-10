@@ -17,8 +17,8 @@ If the user IS logged in, they will be redirected to a "/" view exclusively for 
 ### `/`
 
   * `GET /businesses/<int:id>`
-  * (route for search view goes here)
-  * (route for category view goes here)
+  * `GET /search/query`
+  * `GET /categories/<int:id>/`
 
 ### `/businesses/<int:id>`
 
@@ -29,5 +29,4 @@ Allow users to view a specific business' page that displays images, reviews, and
   * `GET /businesses/<int:id>/reviews/new`
   * `GET /businesses/edit/<int:id>`
   * `GET /businesses/<int:id>/reviews/<int:id>/edit`
-  * `GET /search/query`
-  * `GET /categories/<int:id>/`
+
